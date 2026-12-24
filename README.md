@@ -10,6 +10,14 @@
 
 A one-page resume for students and graduates of Ateneo de Manila University in Quezon City, applying in software and IT: education, experience, projects and technical skills. Edit it online and let the built-in AI assistant customise it for you. Free to start, no card needed.
 
+## Who this is for
+
+Students and graduates of Ateneo de Manila University (ADMU) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+Ateneo de Manila University resume template, Ateneo de Manila University resume, Ateneo de Manila University CV, ADMU resume template, US Letter resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
